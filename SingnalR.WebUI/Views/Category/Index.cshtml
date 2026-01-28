@@ -1,0 +1,51 @@
+﻿@model List<SingnalR.WebUI.Dtos.CategoryDtos.ResultCategoryDto>
+@{
+	ViewData["Title"] = "Index";
+	Layout = "~/Views/AdminLayout/Index.cshtml";
+	int count = 0;
+}
+
+<div class="content">
+	<div class="container-fluid">
+		<h4 class="page-title">Kategoriler</h4>
+		<div class="row">
+			<div class="col-md-12">
+				<div class="card">
+					<div class="card-header">
+						<div class="card-title">Mevcut Kategoriler</div>
+					</div>
+					<div class="card-body">
+						<table class="table mt-3">
+							<thead>
+								<tr>
+									<th scope="col">#</th>
+									<th scope="col">Kategori Adı</th>
+									<th scope="col">Durum</th>
+									<th scope="col">Güncelle</th>
+									<th scope="col">Sil</th>
+								</tr>
+							</thead>
+							<tbody>
+								@foreach(var item in Model)
+								{
+									count++;
+									<tr>
+										<td>@count</td>
+										<td>@item.CategoryName</td>
+										<td style="color:@(item.Status ? "blue" : "darkred")">
+											@(item.Status ? "Aktif" : "Pasif")
+										</td>
+										<td><a href="/Category/UpdateCategory/@item.CategoryId" class="btn btn-outline-success">Güncelle</a></td>
+										<td><a href="/Category/DeleteCategory/@item.CategoryId" class="btn btn-outline-danger">Sil</a></td>
+									</tr>
+								}
+							</tbody>
+						</table>
+						<a href="/Category/CreateCategory" class="btn btn-outline-primary">Yeni Kategori Oluştur</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+

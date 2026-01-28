@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "QR İşlemleri";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title mb-4">QR İşlemleri</h4>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card shadow-sm">
+                    <div class="card-header">
+                        <h5 class="mb-0">QR Kod Oluştur</h5>
+                    </div>
+                    <div class="card-body">
+                        <form method="post" asp-action="Index" asp-controller="QrCode">
+                            <div class="form-group mb-3">
+                                <input type="text" name="value" class="form-control" placeholder="Metin veya link girin" />
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100">
+                                QR Oluştur
+                            </button>
+                        </form>
+
+                        @if (ViewBag.QrCodeImage != null)
+                        {
+                            <hr />
+                            <div class="text-center">
+                                <img src="@ViewBag.QrCodeImage"
+                                     alt="QR Code"
+                                     class="img-fluid"
+                                     style="max-width:300px;" />
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

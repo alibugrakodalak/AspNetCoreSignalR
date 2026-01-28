@@ -1,0 +1,148 @@
+﻿<div class="sidebar">
+	<div class="scrollbar-inner sidebar-wrapper">
+		<div class="user">
+			<div class="photo">
+				<img src="~/Ready-Bootstrap-Dashboard-master/assets/img/profile.jpg">
+			</div>
+			<div class="info">
+				<a class="" data-toggle="collapse" href="#collapseExample" aria-expanded="true">
+					<span>
+						Ali Buğra 
+						<span class="user-level">Admin</span>
+						<span class="caret"></span>
+					</span>
+				</a>
+				<div class="clearfix"></div>
+
+				<div class="collapse in" id="collapseExample" aria-expanded="true" style="">
+					<ul class="nav">
+						<li>
+							<a href="/Default/Index/">
+								<span class="link-collapse">Siteye Git</span>
+							</a>
+						</li>
+						<li>
+							<a href="/Setting/Index/">
+								<span class="link-collapse">Profilim</span>
+							</a>
+						</li>
+						<li>
+							<a href="#settings">
+								<span class="link-collapse">Kullanıcı Listesi</span>
+							</a>
+						</li>
+						<li>
+							<a href="/Register/Index/">
+								<span class="link-collapse">Yeni Kullanıcı Ekle</span>
+							</a>
+						</li>					
+					</ul>
+				</div>
+			</div>
+		</div>
+		<ul class="nav">			
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "ProgressBars" ? "active" : "")">
+				<a href="/ProgressBars/Index/">
+					<i class="la la-bar-chart"></i>
+					<p>Dashboard</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "Statistics" ? "active" : "")">
+				<a href="/Statistics/Index">
+					<i class="la la-clock-o"></i>
+					<p>Canlı Veriler</p>
+				</a>
+			</li>
+			<li class="nav-item">
+				<a href="/Menu/Index/">
+					<i class="la la-book"></i>
+					<p>Menü</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "Category" ? "active" : "")">
+				<a href="/Category/Index/">
+					<i class="la la-reorder"></i>
+					<p>Kategoriler</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "Product" ? "active" : "")">
+				<a href="/Product/Index/">
+					<i class="la la-shopping-cart"></i>
+					<p>Ürünler</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "MenuTable" ? "active" : "")">
+				<a href="/MenuTable/Index/">
+					<i class="la la-object-ungroup"></i>
+					<p>Masalar</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "MenuTable" ? "active" : "")">
+				<a href="/MenuTable/TableListByStatus/">
+					<i class="la la-object-ungroup"></i>
+					<p>Masa Durumları</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "Booking" ? "active" : "")">
+				<a href="/Booking/Index/">
+					<i class="la la-clipboard"></i>
+					<p>Rezervasyonlar</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "About" ? "active" : "")">
+				<a href="/About/Index">
+					<i class="la la-comments"></i>
+					<p>Hakkımızda</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "Contact" ? "active" : "")">
+				<a href="/Contact/Index">
+					<i class="la la-phone"></i>
+					<p>İletişim</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "QrCode" ? "active" : "")">
+				<a href="/QrCode/Index">
+					<i class="la la-pencil-square"></i>
+					<p>QR İşlemleri</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "Discount" ? "active" : "")">
+				<a href="/Discount/Index">
+					<i class="la la-flash"></i>
+					<p>İndirimler</p>
+				</a>
+			</li>			
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "Notifications" ? "active" : "")">
+				<a href="/Notifications/Index">
+					<i class="la la-commenting"></i>
+					<p>Bildirimler</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "SocailMedai" ? "active" : "")">
+				<a href="/SocailMedai/Index">
+					<i class="la la-instagram"></i>
+					<p>Sosyal Medya</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "Message" ? "active" : "")">
+				<a href="/Message/Index">
+					<i class="la la-instagram"></i>
+					<p>Mesajlar</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "Slider" ? "active" : "")">
+				<a href="/Slider/Index">
+					<i class="la la-thumbs-o-up"></i>
+					<p>Öne Çıkanlar</p>
+				</a>
+			</li>
+			<li class="nav-item @(ViewContext.RouteData.Values["controller"].ToString() == "Testimonail" ? "active" : "")">
+				<a href="/Testimonail/Index">
+					<i class="la la-users"></i>
+					<p>Referanslar</p>
+				</a>
+			</li>
+		</ul>
+	</div>
+</div>

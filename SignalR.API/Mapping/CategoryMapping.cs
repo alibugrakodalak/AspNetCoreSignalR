@@ -1,0 +1,17 @@
+﻿using AutoMapper;
+using SignalR.DtoLayer.CategoryDto;
+using SignalR.EntityLayer.Entites;
+
+namespace SignalR.API.Mapping
+{
+    public class CategoryMapping : Profile
+    {
+        public CategoryMapping()
+        {
+            CreateMap<Category, ResultCategoryDto>().ReverseMap();
+            CreateMap<Category, GetCategoryDto>().ReverseMap();
+            CreateMap<Category, UpdateCategoryDto>().ReverseMap();
+            CreateMap<Category, CreateCategoryDto>().ReverseMap();  
+        }
+    }
+}
